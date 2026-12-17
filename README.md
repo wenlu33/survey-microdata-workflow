@@ -4,6 +4,8 @@
 
 How do you turn several large survey exports into a sample you can actually analyze? This project makes the steps visible: check response coding, document missingness, attach state-level covariates, and verify the result in SQL.
 
+The full analysis, extended to 2015 to 2023 with 558,410 students in 45 states, is in [ecig-taxes-adolescent-weight](https://github.com/wenlu33/ecig-taxes-adolescent-weight).
+
 It is a Python/SQL companion to my adolescent-health survey research, whose original econometric analysis was written in Stata. The companion was prepared in October 2026. It focuses on data preparation and validation.
 
 **576,452 source responses → 400,742 complete responses → 43 survey sites**
